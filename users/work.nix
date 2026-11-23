@@ -211,7 +211,7 @@ in
       ag-sync
 
       custom.secrets.ag.shortcuts
-      pkgs.stable.linphone
+      pkgs.linphone
       pkgs.teams-for-linux
 
       fd

@@ -14,11 +14,11 @@
         "tailwindcss-browser-src": "tailwindcss-browser-src"
       },
       "locked": {
-        "lastModified": 1795425579,
-        "narHash": "sha256-u7Rfr2kPXVhLxC1nrnpr+1l/WJ75HIZgRoxyWhjyHF4=",
+        "lastModified": 1796034940,
+        "narHash": "sha256-+XkYJ4DVtVG+f453C7+5o8QEg8g/O3G/OBQBAgjPlBY=",
         "ref": "refs/heads/main",
-        "rev": "9908d9b67b2001f95adcd1eb6a95726386b02aae",
-        "revCount": 875,
+        "rev": "3faa2257bb4e6c9afe9069c51b4cce781a5faca8",
+        "revCount": 896,
         "type": "git",
         "url": "ssh://git@gitlab.active-group.de/ag/active-accounting.git"
       },
@@ -75,11 +75,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1792507013,
-        "narHash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U=",
+        "lastModified": 1795823210,
+        "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
         "owner": "ryantm",
         "repo": "agenix",
-        "rev": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
+        "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
         "type": "github"
       },
       "original": {
@@ -737,11 +737,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795366757,
-        "narHash": "sha256-Tp4Kh4R7ID1f2mMCDlb2PiFQ/DZZsnXB2u2juWN+TT4=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "3b8140d21fa0a70b1b38c2ed29853dfe686234a6",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -1028,11 +1028,11 @@
         "nixpkgs": "nixpkgs_16"
       },
       "locked": {
-        "lastModified": 1795425715,
-        "narHash": "sha256-HmNHOMypKaBEWsCmAMpnpbZH6KEZ7EAvz5Nzx2lPKGw=",
+        "lastModified": 1796034951,
+        "narHash": "sha256-nYyaGei8PPbFIp+FK6QZ3kZtNcEUnkSGtdAfAZdylOI=",
         "owner": "active-group",
         "repo": "nix-starter-kit",
-        "rev": "65e6f1e1b008e8ae9c7779132a1c731285f98495",
+        "rev": "505a2291b195bb44d9b648cc04a2836d85cbe6e1",
         "type": "github"
       },
       "original": {
@@ -1212,11 +1212,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1795448289,
-        "narHash": "sha256-JF74P+GnHDcy4ByeJwhtjqHVqVZF7F6S/wRRC4rr/Qc=",
+        "lastModified": 1796190895,
+        "narHash": "sha256-GrL+AfAlZ6r+nZqFIrT5U/UHtUs08sQstlGh0ITHbQw=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "ac37cd0fc990d9db099aba703fe65a80b14f8ccf",
+        "rev": "b8390f3b8081f0e6f655b00c9a9e15e2402b71e3",
         "type": "github"
       },
       "original": {
@@ -1228,11 +1228,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1795925868,
-        "narHash": "sha256-goWatB2okBx/aT52TMG8Q/0k4Jjer+90eTsmaKylD9s=",
+        "lastModified": 1796121032,
+        "narHash": "sha256-ktTR7WJl5cgkvMsqlU7QSa49E9jg8R6MwjbjVrbWNc4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "113c61690ba6e41a3ad5d24e97c0e34f87667543",
+        "rev": "3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b",
         "type": "github"
       },
       "original": {
@@ -1355,11 +1355,11 @@
     },
     "nixpkgs_17": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
@@ -1521,11 +1521,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795448573,
-        "narHash": "sha256-Zjhwv9IP8VwdaRqhYxdvPNv97Ksfrz2s0JYwLzMVglg=",
+        "lastModified": 1796190609,
+        "narHash": "sha256-FrZE80ixquhf9Rimz5jG5QvSVZGHC3ODApBZ5FmmtKY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "0be2898e5e494ff97a0e84ac73a5b63924075bcd",
+        "rev": "977bd0beed027b1667b3b13b8861f60bbb6a8166",
         "type": "github"
       },
       "original": {

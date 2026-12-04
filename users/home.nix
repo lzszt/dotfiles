@@ -45,7 +45,7 @@
     jetbrains.datagrip
 
     prusa-slicer
-    openscad-unstable
+    stable.openscad-unstable
 
     teamviewer
 

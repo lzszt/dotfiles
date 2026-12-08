@@ -52,7 +52,14 @@
     shell = pkgs.fish;
   }) custom.users;
 
-  programs.fish.enable = true;
+  programs = {
+    ssh = {
+      hostKeyAlgorithms = [ "ssh-mldsa44-ed25519" ];
+      kexAlgorithms = [ "mlkem768x25519-sha256" ];
+      extraConfig = "RequiredRSASize 3072";
+    };
+    fish.enable = true;
+  };
 
   environment.systemPackages = [
     pkgs.nixfmt

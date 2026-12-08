@@ -15,6 +15,12 @@ in
       enable = true;
 
       matchBlocks = cfg.matchBlocks // {
+        "gitlab.active-group.de".extraOptions = {
+          HostKeyAlgorithms = "ssh-ed25519";
+          KexAlgorithms = "sntrup761x25519-sha512@openssh.com";
+        };
+        "gitlab.com".extraOptions."HostKeyAlgorithms" = "ssh-ed25519";
+        "github.com".extraOptions."HostKeyAlgorithms" = "ssh-ed25519";
         "*" = {
           forwardAgent = false;
           addKeysToAgent = "yes";

@@ -28,9 +28,9 @@
   # shairport-sync announces itself to iPhones and Macs through Avahi over D-Bus
   services.avahi = {
     enable = true;
-    publish = {
-      enable = true;
-      userServices = true; # allows programs to publish services over D-Bus
+    settings.publish = {
+      disable-publishing = false;
+      disable-user-service-publishing = false; # allows programs to publish services over D-Bus
     };
   };
 

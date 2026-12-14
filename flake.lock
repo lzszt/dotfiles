@@ -288,11 +288,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797239845,
-        "narHash": "sha256-bH2hyb8U2lTrEknKseqwrjvZtHbi8gSfS1E+GFzz2M4=",
+        "lastModified": 1797264766,
+        "narHash": "sha256-czh1N7l+Crk26vmVSI64eIVMBDEgN4/zpSXHbl2w/IQ=",
         "ref": "refs/heads/main",
-        "rev": "aa5a3940b3713a061949ba0e1d6565a28801ef7d",
-        "revCount": 69,
+        "rev": "1981c4e020d8a54743e4029d4591782fdbd8d1c0",
+        "revCount": 70,
         "type": "git",
         "url": "ssh://git@github.com/lzszt/dotfile-secrets"
       },

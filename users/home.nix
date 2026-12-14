@@ -42,7 +42,7 @@
     docker
     docker-compose
 
-    jetbrains.datagrip
+    datagrip
 
     prusa-slicer
     stable.openscad-unstable

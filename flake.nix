@@ -8,8 +8,14 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    dotfile-secrets.url = "git+ssh://git@github.com/lzszt/dotfile-secrets";
-    haskellmode.url = "gitlab:Zwiebeljunge/haskellmode";
+    dotfile-secrets = {
+      url = "git+ssh://git@github.com/lzszt/dotfile-secrets";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    haskellmode = {
+      url = "gitlab:Zwiebeljunge/haskellmode";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # haskellmode.url = "git+file:///home/leitz/projects/haskellmode";
 
     nur = {
@@ -21,9 +27,14 @@
 
     nix-starter-kit.url = "github:active-group/nix-starter-kit";
 
-    hetzner-setup.url = "github:lzszt/hetzner-setup";
-
-    zig-utils.url = "github:lzszt/zig-utils";
+    hetzner-setup = {
+      url = "github:lzszt/hetzner-setup";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    zig-utils = {
+      url = "github:lzszt/zig-utils";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

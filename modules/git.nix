@@ -13,7 +13,7 @@ in
         name = "Felix Leitz";
         email = cfg.email;
       };
-      pull.rebase = "false";
+      pull.rebase = "true";
       init.defaultBranch = "main";
     };
     ignores = [

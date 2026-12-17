@@ -61,12 +61,11 @@
     {
       formatter.${system} = pkgs.nixfmt;
       nixosConfigurations =
-        let
-          machines = lib.my.readDirNames ./hosts;
-        in
-        builtins.foldl' (
+        ./hosts
+        |> lib.my.readDirNames
+        |> builtins.foldl' (
           acc: hostname: acc // { ${hostname} = lib.my.mkNixosSystem { inherit hostname inputs self; }; }
-        ) { } machines;
+        ) { };
 
       devShells.${system}.default = pkgs.mkShell {
         buildInputs = [

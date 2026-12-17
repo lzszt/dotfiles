@@ -1010,11 +1010,11 @@
         "nixpkgs": "nixpkgs_13"
       },
       "locked": {
-        "lastModified": 1796999409,
-        "narHash": "sha256-Zz8Cvo5Nt8/pLEcbLJ2NPnjsZ+6IxE9uMLCQ5LYXkOE=",
+        "lastModified": 1797503249,
+        "narHash": "sha256-lU/fi8/vc5D9BU2b9RDJOKOKNr8SdL2xHEkxGFTj9Sg=",
         "owner": "active-group",
         "repo": "nix-starter-kit",
-        "rev": "dae1ff719e567e4c3eb22da08b091273b007eb56",
+        "rev": "d5a9c116999af9d84a5da90e27a84e3f6db17735",
         "type": "github"
       },
       "original": {
